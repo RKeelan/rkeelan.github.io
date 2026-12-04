@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T17:13:11.301412+00:00",
+  "generated_at": "2026-12-04T14:50:24.673272+00:00",
   "sites": [
     {
       "name": "lesson-planner",
@@ -21,13 +21,6 @@
       "description": "Single-page reference posters",
       "repo_url": "https://github.com/RKeelan/Posters",
       "site_url": "https://rkeelan.github.io/Posters/"
-    },
-    {
-      "name": "Prosody",
-      "full_name": "RKeelan/Prosody",
-      "description": "A single-poem study session: syntax before interpretation, granular before broad.",
-      "repo_url": "https://github.com/RKeelan/Prosody",
-      "site_url": "https://rkeelan.github.io/Prosody/"
     },
     {
       "name": "scanned-image-cleaner",
